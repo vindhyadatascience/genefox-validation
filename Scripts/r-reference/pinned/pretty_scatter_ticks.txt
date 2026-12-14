@@ -1,0 +1,14 @@
+# Pinned GeneFox expected-value data for pretty_scatter_ticks.R
+# Extracted from FoxKit/Tests/FoxCoreTests/FoxScatterPrettyTicksTests.swift (data-only; no app or test logic).
+/// `ScatterTickPin(low:high:ticks:)` lines below and compares R's output with each literal.
+        out.append(ScatterTickPin(low: 0.814, high: 5.836, ticks: "1 2 3 4 5"))
+        out.append(ScatterTickPin(low: 1.464, high: 5.136, ticks: "2 3 4 5"))
+        out.append(ScatterTickPin(low: -0.48, high: 12.48, ticks: "0 2 4 6 8 10 12"))
+        out.append(ScatterTickPin(low: 1.8, high: 7.2, ticks: "2 3 4 5 6 7"))
+        out.append(ScatterTickPin(low: 1.376, high: 7.424, ticks: "2 3 4 5 6 7"))
+        out.append(ScatterTickPin(low: 29.4, high: 45.6, ticks: "30 35 40 45"))
+        out.append(ScatterTickPin(low: 0.84, high: 5.16, ticks: "1 2 3 4 5"))
+        out.append(ScatterTickPin(low: -28.656, high: 18.756, ticks: "-20 -10 0 10"))
+        out.append(ScatterTickPin(low: 0.009, high: 0.09, ticks: "0.02 0.04 0.06 0.08"))
+        out.append(ScatterTickPin(low: -2.2, high: 0.35, ticks: "-2.0 -1.5 -1.0 -0.5 0.0"))
+        out.append(ScatterTickPin(low: 980.0, high: 1620.0, ticks: "1000 1100 1200 1300 1400 1500 1600"))

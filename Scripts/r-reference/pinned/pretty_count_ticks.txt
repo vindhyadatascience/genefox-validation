@@ -1,0 +1,20 @@
+# Pinned GeneFox expected-value data for pretty_count_ticks.R
+# Extracted from Tests/LocusTests/FoxHistogramCountAxisTests.swift (data-only; no app or test logic).
+    /// The pins, one per line in `PrettyPin(low:high:ticks:)` form so `Scripts/r-reference/pretty_count_ticks.R`
+        out.append(PrettyPin(low: 0.0, high: 1.0, ticks: "0 1"))
+        out.append(PrettyPin(low: 0.0, high: 2.0, ticks: "0 1 2"))
+        out.append(PrettyPin(low: 0.0, high: 3.0, ticks: "0 1 2 3"))
+        out.append(PrettyPin(low: 0.0, high: 4.0, ticks: "0 1 2 3 4"))
+        out.append(PrettyPin(low: 0.0, high: 5.0, ticks: "0 1 2 3 4 5"))
+        out.append(PrettyPin(low: 0.0, high: 7.0, ticks: "0 1 2 3 4 5 6 7"))
+        out.append(PrettyPin(low: 0.0, high: 9.0, ticks: "0 2 4 6 8"))
+        out.append(PrettyPin(low: 0.0, high: 10.0, ticks: "0 2 4 6 8 10"))
+        out.append(PrettyPin(low: 0.0, high: 13.0, ticks: "0 2 4 6 8 10 12"))
+        out.append(PrettyPin(low: 0.0, high: 20.0, ticks: "0 5 10 15 20"))
+        out.append(PrettyPin(low: 0.0, high: 37.0, ticks: "0 10 20 30"))
+        out.append(PrettyPin(low: 0.0, high: 100.0, ticks: "0 20 40 60 80 100"))
+        out.append(PrettyPin(low: 0.0, high: 183.0, ticks: "0 50 100 150"))
+        out.append(PrettyPin(low: 0.0, high: 1234.0, ticks: "0 200 400 600 800 1000 1200"))
+        out.append(PrettyPin(low: -3.0, high: 4.0, ticks: "-3 -2 -1 0 1 2 3 4"))
+        out.append(PrettyPin(low: -12.0, high: 5.0, ticks: "-10 -5 0 5"))
+        out.append(PrettyPin(low: 0.0, high: 0.5, ticks: ""))

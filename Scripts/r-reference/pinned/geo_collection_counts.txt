@@ -1,0 +1,43 @@
+# Pinned GeneFox expected-value data for geo_collection_counts.R
+# Extracted from FoxKit/Tests/FoxCoreTests/GEOCollectionOverlapTests.swift (data-only; no app or test logic).
+    static let gse10 = """
+    ^SERIES = GSE10
+    ^SAMPLE = GSM100
+    !Sample_characteristics_ch1 = patient id: P1
+    !Sample_characteristics_ch1 = treatment: cisplatin + paclitaxel
+    ^SAMPLE = GSM101
+    !Sample_characteristics_ch1 = patient id: P1
+    !Sample_characteristics_ch1 = treatment: cisplatin (CDDP)
+    ^SAMPLE = GSM102
+    !Sample_characteristics_ch1 = patient id: P2
+    !Sample_characteristics_ch1 = treatment: CDDP
+    ^SAMPLE = GSM103
+    !Sample_characteristics_ch1 = patient id: P3
+    !Sample_characteristics_ch1 = treatment: Platinol and radiotherapy
+    ^SAMPLE = GSM104
+    !Sample_characteristics_ch1 = patient id: P4
+    !Sample_characteristics_ch1 = treatment: carboplatin
+    """
+    static let gse11 = """
+    ^SERIES = GSE11
+    ^SAMPLE = GSM102
+    !Sample_characteristics_ch1 = patient id: X2
+    !Sample_characteristics_ch1 = treatment: cddp
+    ^SAMPLE = GSM104
+    !Sample_characteristics_ch1 = treatment: carboplatin
+    ^SAMPLE = GSM110
+    !Sample_characteristics_ch1 = patient id: P1
+    !Sample_characteristics_ch1 = treatment: cisplatin
+    ^SAMPLE = GSM111
+    !Sample_characteristics_ch1 = patient id: X3
+    !Sample_characteristics_ch1 = treatment: none
+    """
+    static let gse12 = """
+    ^SERIES = GSE12
+    ^SAMPLE = GSM100
+    !Sample_characteristics_ch1 = patient id: Q1
+    !Sample_characteristics_ch1 = treatment: cisplatin
+    ^SAMPLE = GSM101
+    !Sample_characteristics_ch1 = patient id: Q2
+    !Sample_characteristics_ch1 = treatment: cisplatin
+    """

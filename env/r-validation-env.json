@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "description": "Single pinned R validation environment shared by reference scripts and live R agreement tests.",
+  "image_target": "r-tests",
+  "local_image_tag": "genefox-r-tests:local",
+  "r_base": "rocker/r-ver:4.6.2@sha256:8739c76d2d9316698a7145b032601f1e82249fdee34670d7b4a0a40d6bacd95a",
+  "r_version": "4.6.2",
+  "cran_snapshot_date": "2026-11-01",
+  "cran_repository_template": "https://packagemanager.posit.co/cran/2026-11-01/bin/linux/noble-{arch}/{r_minor}",
+  "bioconductor_version": "3.24",
+  "lockfile_in_image": "/opt/genefox/container/r-validation-lock.json",
+  "pinned_source_packages": [
+    {
+      "package": "dunn.test",
+      "version": "1.4.1",
+      "sha256": "e643d844dd89a466effa603748d88a505daba4a75c405240282227bc9c880f0c",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/Archive/dunn.test/dunn.test_1.4.1.tar.gz"
+      ]
+    },
+    {
+      "package": "drc",
+      "version": "4.0.0",
+      "tarball_version": "4.0-0",
+      "sha256": "4fec25ca2d44dbb69259051a18c7323def632976e78998eb950f1e93c23a552b",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/drc_4.0-0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/drc/drc_4.0-0.tar.gz"
+      ]
+    },
+    {
+      "package": "limma",
+      "version": "4.0.0",
+      "bioconductor_version": "3.24",
+      "sha256": "812833d1b99f313700d585ba99b5d430a5ef909d80c5e861ae9365cd7a7a7ab4",
+      "urls": [
+        "https://bioconductor.org/packages/3.24/bioc/src/contrib/limma_4.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.24/bioc/src/contrib/Archive/limma/limma_4.0.0.tar.gz"
+      ]
+    },
+    {
+      "package": "edgeR",
+      "version": "5.0.0",
+      "bioconductor_version": "3.24",
+      "sha256": "ffe30855accea535294b5533be978ec139c067a81f12cec83f8cec3aab30aa92",
+      "urls": [
+        "https://bioconductor.org/packages/3.24/bioc/src/contrib/edgeR_5.0.0.tar.gz",
+        "https://bioconductor.org/packages/3.24/bioc/src/contrib/Archive/edgeR/edgeR_5.0.0.tar.gz"
+      ]
+    },
+    {
+      "package": "synergyfinder",
+      "version": "3.21.0",
+      "bioconductor_version": "3.24",
+      "sha256": "42d637e58463fc3f6c9eddd2e0d52dee94b7dbdd51c19d3cab46dd06a5d54aa8",
+      "urls": [
+        "https://bioconductor.org/packages/3.24/bioc/src/contrib/synergyfinder_3.21.0.tar.gz",
+        "https://bioconductor.org/packages/3.24/bioc/src/contrib/Archive/synergyfinder/synergyfinder_3.21.0.tar.gz"
+      ]
+    }
+  ],
+  "bioconductor_packages": [
+    "ComplexHeatmap",
+    "edgeR",
+    "limma",
+    "synergyfinder"
+  ],
+  "required_packages": [
+    "BiocManager",
+    "ComplexHeatmap",
+    "FSA",
+    "circlize",
+    "drc",
+    "dunn.test",
+    "edgeR",
+    "ggplot2",
+    "jsonlite",
+    "knitr",
+    "limma",
+    "pkgdown",
+    "rmarkdown",
+    "rstatix",
+    "scales",
+    "scrutiny",
+    "survival",
+    "synergyfinder"
+  ]
+}

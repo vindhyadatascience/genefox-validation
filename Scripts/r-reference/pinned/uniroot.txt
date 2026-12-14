@@ -1,0 +1,26 @@
+# Pinned GeneFox expected-value data for uniroot.R
+# Extracted from FoxKit/Tests/FoxCoreTests/FoxRootFindingTests.swift (data-only; no app or test logic).
+static let cubicRoots: [Double] = [
+        quarterEpsilon, 2.0945412049478809, 1e-4, 2.0945512665841388, 1e-10, 2.0945514815361843,
+    ]
+static let cosineRoots: [Double] = [
+        quarterEpsilon, 0.73908430786659995, 1e-4, 0.73908430786659995, 1e-10, 0.73908513322531877,
+    ]
+static let exponentialRoots: [Double] = [
+        quarterEpsilon, 2.302584850471936, 1e-4, 2.302584850471936, 1e-10, 2.302585092994085,
+    ]
+static let tripleRootRoots: [Double] = [
+        quarterEpsilon, 0.33335299886669567, 1e-4, 0.33331989339794565, 1e-10, 0.33333333334016274,
+    ]
+static let normalQuantileRoots: [Double] = [
+        quarterEpsilon, 1.9599694494167825, 1e-4, 1.9599694494167825, 1e-10, 1.959963984540054,
+    ]
+static let arctangentRoots: [Double] = [
+        quarterEpsilon, 0.30932915165074321, 1e-4, 0.30933630279819924, 1e-10, 0.30933624960961964,
+    ]
+static let oddCubicRoots: [Double] = [
+        quarterEpsilon, -1.191487962191309, 1e-4, -1.191487962191309, 1e-10, -1.1914878839357335,
+    ]
+static let signedSqrtRoots: [Double] = [
+        quarterEpsilon, 0.1234660252602342, 1e-4, 0.1234660252602342, 1e-10, 0.12345600001715289,
+    ]

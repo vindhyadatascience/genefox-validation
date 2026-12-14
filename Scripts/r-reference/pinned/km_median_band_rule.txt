@@ -1,0 +1,18 @@
+# Pinned GeneFox expected-value data for km_median_band_rule.R
+# Extracted from FoxKit/Tests/FoxCoreTests/KaplanMeierMedianCleanRoomTests.swift (data-only; no app or test logic).
+                   median: 5.5, lower: 3.0, upper: nil),
+                   median: 5.0, lower: 3.0, upper: nil),
+                   median: nil, lower: nil, upper: nil),
+                   median: 3.5, lower: 2.0, upper: nil),
+                   median: 7.0, lower: 2.0, upper: nil),
+                   median: 3.0, lower: 3.0, upper: nil),
+                   median: 4.0, lower: 3.0, upper: nil),
+                   median: 3.5, lower: 2.0, upper: nil),
+                   median: 2.0, lower: 1.0, upper: nil),
+                   median: 1.5, lower: 1.0, upper: nil),
+                   median: 6.0, lower: 3.0, upper: nil),
+                   median: nil, lower: nil, upper: nil),
+                   median: 4.0, lower: nil, upper: nil),
+                   median: 20.5, lower: 15.0, upper: 28.0),
+                   median: 80.0, lower: 61.0, upper: 107.0),
+                   median: 113.0, lower: 85.0, upper: 310.0),

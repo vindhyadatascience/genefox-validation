@@ -1,0 +1,27 @@
+# RNABrowser-327.15. R 4.6.1 is required for exact tied/zero signed ranks.
+# Run: Rscript --vanilla Scripts/r-reference/tumor_normal_completeness.R
+source("Scripts/r-reference/_common.R")
+stopifnot(getRversion() >= "4.6.1")
+W <- "FoxKit/Tests/FoxCoreTests/TumorNormalCompletenessTests.swift"
+tumor <- c(4, 11, 102, 9, 6, 9, 8)
+normal <- c(1, 10, 100, 5, 1, 3, 8)
+paired <- wilcox.test(tumor, normal, paired = TRUE, conf.int = TRUE)
+check(W, "median paired change (zeros included)", median(tumor - normal), "3", kind = "exact")
+check(W, "complete pairs (zeros included)", length(tumor), "7", kind = "exact")
+check(W, "paired V", unname(paired$statistic), "27", kind = "exact")
+check(W, "paired p", paired$p.value, "0.03125", 1e-12, "lt")
+# Unmatched values alter marginal medians without changing the paired estimate.
+stopifnot(median(c(tumor, 1000)) - median(c(normal, -100)) != median(tumor - normal))
+refs <- list(c(1, 2, 3), c(4, 8, 10, 11))
+tests <- lapply(refs, function(ref) wilcox.test(c(tumor, 1000), ref, conf.int = TRUE))
+p <- vapply(tests, function(test) test$p.value, 0.0)
+q <- p.adjust(p, "BH")
+check(W, "tissue A W", unname(tests[[1]]$statistic), "24", kind = "exact")
+check(W, "tissue A p", p[1], "0.012121212121211533", 1e-12, "lt")
+check(W, "tissue A BH q", q[1], "0.024242424242423066", 1e-12, "lt")
+check(W, "tissue B p", p[2], "0.747474747474747625", 1e-12, "lt")
+check(W, "tissue B BH q", q[2], "0.747474747474747625", 1e-12, "lt")
+batch <- wilcox.test(c(4, 11, 102, 9, 1000), refs[[1]])
+check(W, "unpaired batch p", batch$p.value, "0.03571428571428571", 1e-12, "lt")
+check(W, "unpaired batch total n", 5 + length(refs[[1]]), "8", kind = "exact")
+if (report() != 0) quit(status = 1)
